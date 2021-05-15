@@ -14,7 +14,7 @@
     > #source venv/bin/activate
 
 5. export Flask
-    > #export Flask_app=app.py
+    > #export FLASK_APP=emp.py
 
     > #flask run
 
