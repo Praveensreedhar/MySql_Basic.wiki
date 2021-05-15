@@ -15,8 +15,10 @@
 
 5. export Flask
     > #export Flask_app=app.py
+
     > #flask run
 
 7. Debug mode
     > #export FLASK_ENV=development
+
     > #flask run
